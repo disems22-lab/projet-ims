@@ -51,3 +51,13 @@ Le scénario `reg401.xml` envoie un REGISTER pour l'abonné Alice (IMSI 00101000
 Pape Semou DIOUF — Master professionnel Télécommunications et Multimédia, ESMT Dakar.
 
 Projet pédagogique – Télécommunications et réseaux.
+
+## Fichiers de configuration
+
+| Dossier | Contenu |
+|---|---|
+| `config/kamailio/` | Configurations des trois CSCF (`/etc/kamailio_pcscf`, `/etc/kamailio_icscf`, `/etc/kamailio_scscf`) |
+| `config/bind/` | Zone DNS `ims.mnc001.mcc001.3gppnetwork.org` et `named.conf.local` |
+| `config/systemd/` | Unité systemd `kamailio-ims@.service` |
+| `config/pyhss/` | Configuration de PyHSS (`config.yaml`) |
+| `sipp/` | Scénario SIPp `reg401.xml` |
