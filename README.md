@@ -61,3 +61,13 @@ Projet pédagogique – Télécommunications et réseaux.
 | `config/systemd/` | Unité systemd `kamailio-ims@.service` |
 | `config/pyhss/` | Configuration de PyHSS (`config.yaml`) |
 | `sipp/` | Scénario SIPp `reg401.xml` |
+
+## Fichiers de configuration
+
+| Dossier | Contenu |
+|---|---|
+| `config/kamailio/` | Configurations des trois CSCF (`/etc/kamailio_pcscf`, `/etc/kamailio_icscf`, `/etc/kamailio_scscf`) |
+| `config/bind/` | Zone DNS `ims.mnc001.mcc001.3gppnetwork.org` et `named.conf.local` |
+| `config/systemd/` | Unité systemd `kamailio-ims@.service` |
+| `config/pyhss/` | Configuration de PyHSS (`config.yaml`) |
+| `sipp/` | Scénario SIPp `reg401.xml` |
